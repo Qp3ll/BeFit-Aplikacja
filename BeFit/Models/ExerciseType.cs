@@ -8,6 +8,8 @@ namespace BeFit.Models
 
         [Required]
         [MaxLength(200)]
+
+        [Display(Name = "Nazwa ćwiczenia")]
         public string Name { get; set; } = string.Empty;
     }
 }

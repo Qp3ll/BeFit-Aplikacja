@@ -1,0 +1,22 @@
+﻿@page
+@model RegisterConfirmationModel
+@{
+    ViewData["Title"] = "";
+}
+
+<h1>@ViewData["Title"]</h1>
+@{
+    if (@Model.DisplayConfirmAccountLink)
+    {
+<p>
+   
+</p>
+    }
+    else
+    {
+<p>
+        Sprawdź mail aby potwierdzić rejestracje konta.
+</p>
+    }
+}
+
